@@ -724,6 +724,7 @@ export default async function Home() {
               ["FAQ", "#faq"],
               ["Blog", "/blog"],
               ["Free templates", "/templates"],
+              ["Free tools", "/tools"],
             ]}
           />
           <FooterCol

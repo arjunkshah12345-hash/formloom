@@ -112,7 +112,7 @@ Export your old responses from Typeform as CSV before you cancel.
 
 ## Bottom line
 
-Typeform's pricing makes sense for teams that use its integrations and advanced features. For everyone else, the response caps and the price of branding removal are hard to justify. See the full [Formloom vs Typeform comparison](/blog/formloom-vs-typeform), [start free](/signup) with 1,000 responses a month, or check [Formloom pricing](/#pricing). At launch, \`LAUNCH50\` takes half off your first Pro payment.
+Typeform's pricing makes sense for teams that use its integrations and advanced features. For everyone else, the response caps and the price of branding removal are hard to justify. Run your own numbers in the [Typeform cost calculator](/tools/typeform-cost-calculator). See the full [Formloom vs Typeform comparison](/blog/formloom-vs-typeform), [start free](/signup) with 1,000 responses a month, or check [Formloom pricing](/#pricing). At launch, \`LAUNCH50\` takes half off your first Pro payment.
 
 ## Sources
 

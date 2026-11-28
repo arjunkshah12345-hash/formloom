@@ -17,6 +17,9 @@ export function BlogShell({ children }: { children: ReactNode }) {
             <Link href="/templates" className="rounded-full px-3 py-2 text-ink-3 transition hover:text-ink max-sm:hidden">
               Templates
             </Link>
+            <Link href="/tools" className="rounded-full px-3 py-2 text-ink-3 transition hover:text-ink max-md:hidden">
+              Tools
+            </Link>
             <Link href="/blog" className="rounded-full px-3 py-2 text-ink-3 transition hover:text-ink">
               Blog
             </Link>
@@ -40,6 +43,7 @@ export function BlogShell({ children }: { children: ReactNode }) {
             <Link href="/typeform-alternative" className="hover:text-ink">Free Typeform alternative</Link>
             <Link href="/blog" className="hover:text-ink">Blog</Link>
             <Link href="/templates" className="hover:text-ink">Templates</Link>
+            <Link href="/tools" className="hover:text-ink">Free tools</Link>
             <Link href="/#pricing" className="hover:text-ink">Pricing</Link>
             <Link href="/docs/agents" className="hover:text-ink">For AI agents</Link>
             <a href="/llms.txt" className="hover:text-ink">llms.txt</a>

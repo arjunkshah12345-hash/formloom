@@ -1,6 +1,7 @@
 import { COMPETITOR_PRICES, dollars, FREE_MONTHLY_RESPONSES, LAUNCH_CODE, LIFETIME_PRICE, PRO_PRICE } from "./plans";
 import { SITE_URL, TAGLINE } from "./site";
 import { TEMPLATE_PAGES } from "../content/template-pages";
+import { TOOL_PAGES } from "../content/tools";
 
 /**
  * Plain facts about Formloom for machines: llms.txt, the MCP server and structured data read from here,
@@ -61,6 +62,10 @@ ${posts.map((x) => `- [${x.title}](${b}/blog/${x.slug}.md): ${x.description}`).j
 ## Free templates (try live, copy in one click)
 
 ${TEMPLATE_PAGES.map((t) => `- [${t.h1}](${b}/templates/${t.slug}): ${t.description}`).join("\n")}
+
+## Free calculators
+
+${TOOL_PAGES.map((t) => `- [${t.h1}](${b}/tools/${t.slug}): ${t.description}`).join("\n")}
 
 ## Product
 
