@@ -17,6 +17,13 @@ type Stage =
 
 export type PlayerMode = "live" | "preview" | "embed";
 
+/** Where "Made with Formloom" links go: the homepage, tagged so we can see which forms bring people in. */
+function brandHref(slug: string | undefined, medium: "badge" | "end_screen") {
+  const q = new URLSearchParams({ utm_source: "form", utm_medium: medium, utm_campaign: "made_with" });
+  if (slug) q.set("utm_content", slug);
+  return `https://formloom.app/?${q}`;
+}
+
 type Props = {
   definition: FormDefinition;
   slug?: string;
@@ -388,6 +395,12 @@ export default function Player({ definition: def, slug, mode = "live", closedMes
           </div>
         ) : null}
         {ending.redirectUrl && mode !== "preview" ? <p className="fl-hint mt-6 text-sm">Redirecting…</p> : null}
+        {def.settings.showBranding && mode !== "preview" && !ending.redirectUrl ? (
+          <a className="fl-made" href={brandHref(slug, "end_screen")} target="_blank" rel="noreferrer">
+            <span>Make a form like this, free</span>
+            <span aria-hidden>→</span>
+          </a>
+        ) : null}
         {mode === "preview" ? (
           <button type="button" className="fl-ghost mt-8" onClick={restart}>
             <RotateCcw className="size-4" /> Restart preview
@@ -440,7 +453,7 @@ export default function Player({ definition: def, slug, mode = "live", closedMes
 
       <div className="fl-footer">
         {def.settings.showBranding ? (
-          <a className="fl-brand" href="/" target="_blank" rel="noreferrer">
+          <a className="fl-brand" href={brandHref(slug, "badge")} target="_blank" rel="noreferrer">
             Made with <b>Formloom</b>
           </a>
         ) : (

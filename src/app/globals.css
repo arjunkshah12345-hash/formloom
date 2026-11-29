@@ -532,6 +532,23 @@ textarea.input {
   color: var(--fl-btn-text);
   opacity: 0.92;
 }
+.fl-made {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 40px;
+  padding: 10px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--fl-a-08);
+  background: var(--fl-a-08);
+  color: var(--fl-q);
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  font-size: 14px;
+  transition: transform 0.15s ease;
+}
+.fl-made:hover {
+  transform: translateY(-1px);
+}
 .fl-brand:hover {
   opacity: 1;
 }
