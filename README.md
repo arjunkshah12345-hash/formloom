@@ -6,6 +6,10 @@
 
 ![The Formloom form builder](docs/screenshot.png)
 
+**Ask your coding agent for a form, get a live link.** Formloom ships an MCP server, so Claude Code, Cursor or any MCP client can create, publish and read forms ([agent docs](https://formloom.app/docs/agents)):
+
+![Claude creates and publishes a real Formloom form through MCP, then reads the response back](docs/agent-demo.gif)
+
 Build beautiful one-question-at-a-time forms with logic jumps, answer recall, themes and real analytics, and keep every response on your own server. One Next.js app, one SQLite file, no external services.
 
 **Try it hosted:** https://formloom.app — make an account, build a form and publish it. Or self-host it below.
