@@ -69,6 +69,7 @@ ${TOOL_PAGES.map((t) => `- [${t.h1}](${b}/tools/${t.slug}): ${t.description}`).j
 
 ## Product
 
+- [Import a Typeform](${b}/import/typeform): paste a published Typeform link; questions, logic, endings, hidden fields and theme colours are rebuilt on Formloom with a live preview, then saved to a free account.
 - [Home and pricing](${b}/)
 - [Sign up free](${b}/signup)
 - [Source code and self-hosting guide](${REPO})

@@ -15,6 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...POSTS.map((p) => ({ url: `${SITE_URL}/blog/${p.slug}`, lastModified: p.updated ?? p.date, changeFrequency: "monthly" as const, priority: 0.8 })),
     { url: `${SITE_URL}/templates`, lastModified: "2026-11-27", changeFrequency: "weekly", priority: 0.85 },
     ...TEMPLATE_PAGES.map((t) => ({ url: `${SITE_URL}/templates/${t.slug}`, lastModified: "2026-11-27", changeFrequency: "monthly" as const, priority: 0.8 })),
+    { url: `${SITE_URL}/import/typeform`, lastModified: "2026-12-02", changeFrequency: "monthly", priority: 0.9 },
     { url: `${SITE_URL}/tools`, lastModified: "2026-11-28", changeFrequency: "monthly", priority: 0.8 },
     ...TOOL_PAGES.map((t) => ({ url: `${SITE_URL}/tools/${t.slug}`, lastModified: "2026-11-28", changeFrequency: "monthly" as const, priority: 0.8 })),
     { url: `${SITE_URL}/docs/agents`, lastModified: latest, changeFrequency: "monthly", priority: 0.7 },

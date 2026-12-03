@@ -95,10 +95,10 @@ Formloom keeps the part people like (the full-screen, one-question-at-a-time flo
 - **Signed webhooks, a REST API and embeds** (inline or popup).
 - **Built for AI coding agents:** copy a setup prompt into Claude Code, Cursor or Codex, or connect the [MCP server](/docs/agents).
 
-## Move from Typeform in about five minutes
+## Move from Typeform in about a minute
 
-1. [Create a free account](/signup). No credit card.
-2. Start from a template, or rebuild your form question by question. Logic and themes work the same way.
+1. Paste your Typeform link into the [free importer](/import/typeform). Questions, logic, endings, hidden fields and colours come across, and you see a live preview.
+2. Click **Save it free** and create an account. No credit card.
 3. Publish and share the link, or embed it on your site.
 4. Point your old webhook or automation at Formloom's signed webhook.
 
@@ -150,6 +150,9 @@ export default function TypeformAlternativePage() {
         <div className="mt-8 flex flex-wrap items-center gap-3">
           <Link href="/signup" className="inline-flex h-12 items-center rounded-full bg-accent px-7 font-medium text-white transition hover:brightness-110">
             Build a form free
+          </Link>
+          <Link href="/import/typeform" className="inline-flex h-12 items-center rounded-full border border-line-2 px-6 transition hover:border-ink-3">
+            Import a Typeform
           </Link>
           <a href={REPO_URL} className="inline-flex h-12 items-center rounded-full border border-line-2 px-6 transition hover:border-ink-3">
             View the source ↗

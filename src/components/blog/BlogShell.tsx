@@ -44,6 +44,7 @@ export function BlogShell({ children }: { children: ReactNode }) {
             <Link href="/blog" className="hover:text-ink">Blog</Link>
             <Link href="/templates" className="hover:text-ink">Templates</Link>
             <Link href="/tools" className="hover:text-ink">Free tools</Link>
+            <Link href="/import/typeform" className="hover:text-ink">Import from Typeform</Link>
             <Link href="/#pricing" className="hover:text-ink">Pricing</Link>
             <Link href="/docs/agents" className="hover:text-ink">For AI agents</Link>
             <a href="/llms.txt" className="hover:text-ink">llms.txt</a>

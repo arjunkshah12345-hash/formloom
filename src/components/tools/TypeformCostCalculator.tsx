@@ -77,10 +77,10 @@ export function TypeformCostCalculator() {
 
       <div className="mt-6 flex flex-wrap items-center gap-3">
         <a
-          href={`/signup`}
+          href="/import/typeform"
           className="inline-flex h-11 items-center rounded-full bg-accent px-6 font-medium text-white transition hover:brightness-110"
         >
-          Switch free
+          Import your Typeform free
         </a>
         {shareText ? (
           <a

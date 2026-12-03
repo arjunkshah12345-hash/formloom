@@ -725,6 +725,7 @@ export default async function Home() {
               ["Blog", "/blog"],
               ["Free templates", "/templates"],
               ["Free tools", "/tools"],
+              ["Import from Typeform", "/import/typeform"],
             ]}
           />
           <FooterCol
